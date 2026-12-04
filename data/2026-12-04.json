@@ -1,18 +1,34 @@
 [
   {
-    "title": "黄金五十年四次大崩盘复盘：当美联储按下同一个按钮",
-    "title_en": null,
-    "url": "http://www.xueqiu.com/5798578993/419644278",
-    "source": "雪球",
-    "source_en": null,
-    "summary": "",
-    "summary_en": null,
+    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+    "title_en": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+    "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+    "source": "美国消费者新闻与商业频道",
+    "source_en": "CNBC",
+    "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+    "summary_en": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
     "date": "2026-12-04",
     "id": 1,
-    "importance": "high",
-    "analysis": "货币政策变动对全球金融市场有重要影响，投资者应密切关注后续政策走向和相关经济数据。",
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
-      "美联储"
+      "财经"
+    ]
+  },
+  {
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "title_en": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "source": "美国消费者新闻与商业频道",
+    "source_en": "CNBC",
+    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+    "summary_en": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+    "date": "2026-12-04",
+    "id": 2,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
     ]
   },
   {
@@ -24,7 +40,7 @@
     "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
     "summary_en": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
     "date": "2026-12-04",
-    "id": 2,
+    "id": 3,
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
@@ -40,43 +56,11 @@
     "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
     "summary_en": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
     "date": "2026-12-04",
-    "id": 3,
-    "importance": "low",
-    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
-    "tags": [
-      "财经"
-    ]
-  },
-  {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "title_en": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-    "source": "美国消费者新闻与商业频道",
-    "source_en": "CNBC",
-    "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-    "summary_en": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-    "date": "2026-12-04",
     "id": 4,
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
       "财经"
-    ]
-  },
-  {
-    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "title_en": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-    "source": "美国消费者新闻与商业频道",
-    "source_en": "CNBC",
-    "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-    "summary_en": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-    "date": "2026-12-04",
-    "id": 5,
-    "importance": "low",
-    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
-    "tags": [
-      "科技"
     ]
   },
   {
@@ -88,7 +72,7 @@
     "summary": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
     "summary_en": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
     "date": "2026-12-04",
-    "id": 6,
+    "id": 5,
     "importance": "low",
     "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
     "tags": [
@@ -104,7 +88,7 @@
     "summary": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
     "summary_en": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
     "date": "2026-12-04",
-    "id": 7,
+    "id": 6,
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
@@ -120,7 +104,7 @@
     "summary": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
     "summary_en": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
     "date": "2026-12-04",
-    "id": 8,
+    "id": 7,
     "importance": "low",
     "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
     "tags": [
@@ -136,6 +120,22 @@
     "summary": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
     "summary_en": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
     "date": "2026-12-04",
+    "id": 8,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
+    "title_en": "Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health",
+    "url": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+    "source": "市场观察",
+    "source_en": "MarketWatch",
+    "summary": "These celebrities have spoken candidly about the health-related circumstances that inspired them to make a big move to a new home.",
+    "summary_en": "These celebrities have spoken candidly about the health-related circumstances that inspired them to make a big move to a new home.",
+    "date": "2026-12-04",
     "id": 9,
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
@@ -144,15 +144,31 @@
     ]
   },
   {
-    "title": "How Warren Buffett’s stock-selection strategy can live forever",
-    "title_en": "How Warren Buffett’s stock-selection strategy can live forever",
-    "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+    "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+    "title_en": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
     "source": "市场观察",
     "source_en": "MarketWatch",
-    "summary": "Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
-    "summary_en": "Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return",
+    "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+    "summary_en": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
     "date": "2026-12-04",
     "id": 10,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+    "title_en": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+    "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+    "source": "市场观察",
+    "source_en": "MarketWatch",
+    "summary": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+    "summary_en": "Anthropic’s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+    "date": "2026-12-04",
+    "id": 11,
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
@@ -160,45 +176,29 @@
     ]
   },
   {
-    "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-    "title_en": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-    "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "title_en": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
     "source": "市场观察",
     "source_en": "MarketWatch",
-    "summary": "Tech giants are sounding the alarm on cybersecurity. Here’s what consumers should do — and not do.",
-    "summary_en": "Tech giants are sounding the alarm on cybersecurity. Here’s what consumers should do — and not do.",
-    "date": "2026-12-04",
-    "id": 11,
-    "importance": "low",
-    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
-    "tags": [
-      "科技"
-    ]
-  },
-  {
-    "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-    "title_en": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-    "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-    "source": "市场观察",
-    "source_en": "MarketWatch",
-    "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
-    "summary_en": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
+    "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+    "summary_en": "“The paucity of her personal details makes it impossible to stand in judgment.”",
     "date": "2026-12-04",
     "id": 12,
     "importance": "low",
-    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
-      "科技"
+      "财经"
     ]
   },
   {
-    "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-    "title_en": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-    "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-    "source": "市场观察",
-    "source_en": "MarketWatch",
-    "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-    "summary_en": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+    "title": "1 Stat That Makes Apple Hard to Ignore This December",
+    "title_en": "1 Stat That Makes Apple Hard to Ignore This December",
+    "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+    "source": "雅虎财经",
+    "source_en": "YahooFinance",
+    "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
+    "summary_en": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
     "date": "2026-12-04",
     "id": 13,
     "importance": "low",
@@ -208,29 +208,29 @@
     ]
   },
   {
-    "title": "Meta considers smartphone and 'constellation' of other AI devices",
-    "title_en": "Meta considers smartphone and 'constellation' of other AI devices",
-    "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html?.tsrc=rss",
+    "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+    "title_en": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+    "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22&.tsrc=rss",
     "source": "雅虎财经",
     "source_en": "YahooFinance",
-    "summary": "Meta is open to developing a smartphone-like device.",
-    "summary_en": "Meta is open to developing a smartphone-like device.",
+    "summary": "Key TakeawaysSoros Fund Management cut its Apple stake by 26% in the third quarter. Berkshire Hathaway kept all 227.",
+    "summary_en": "Key TakeawaysSoros Fund Management cut its Apple stake by 26% in the third quarter. Berkshire Hathaway kept all 227.",
     "date": "2026-12-04",
     "id": 14,
     "importance": "low",
-    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
-      "科技"
+      "财经"
     ]
   },
   {
-    "title": "Apple's HomeView Could Lift Shrinking Wearables, Evercore Says",
-    "title_en": "Apple's HomeView Could Lift Shrinking Wearables, Evercore Says",
-    "url": "https://finance.yahoo.com/technology/articles/apples-homeview-could-lift-shrinking-175934782.html?.tsrc=rss",
+    "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+    "title_en": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+    "url": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
     "source": "雅虎财经",
     "source_en": "YahooFinance",
-    "summary": "Wearables sales fell 8% last quarter to $8.3 billion",
-    "summary_en": "Wearables sales fell 8% last quarter to $8.3 billion",
+    "summary": "Coinbase CEO Brian Armstrong, SpaceX's Elon Musk and other crypto leaders respond to latest quantum computing warnings. Bitcoin price dives.",
+    "summary_en": "Coinbase CEO Brian Armstrong, SpaceX's Elon Musk and other crypto leaders respond to latest quantum computing warnings. Bitcoin price dives.",
     "date": "2026-12-04",
     "id": 15,
     "importance": "low",
@@ -240,31 +240,15 @@
     ]
   },
   {
-    "title": "Apple Is Now the Only $5 Trillion Company. But Is It a Buy?",
-    "title_en": "Apple Is Now the Only $5 Trillion Company. But Is It a Buy?",
-    "url": "https://www.fool.com/investing/2026/12/03/apple-is-now-the-only-5-trillion-company-but-is-it-a-buy/?.tsrc=rss",
+    "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
+    "title_en": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html?.tsrc=rss",
     "source": "雅虎财经",
     "source_en": "YahooFinance",
-    "summary": "Apple's back in the top spot as it offers safety against uncertainty in AI.",
-    "summary_en": "Apple's back in the top spot as it offers safety against uncertainty in AI.",
+    "summary": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now and Apple Inc. (NASDAQ:AAPL) ranked 6th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The r",
+    "summary_en": "We just published the list of the 10 Best Dow Jones Stocks To Buy Right Now and Apple Inc. (NASDAQ:AAPL) ranked 6th on this list. For much of 2026, the Dow Jones Industrial Average has been setting records. The 30-stock index surpassed the 50,000 barrier for the first time earlier in February. The r",
     "date": "2026-12-04",
     "id": 16,
-    "importance": "low",
-    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
-    "tags": [
-      "科技"
-    ]
-  },
-  {
-    "title": "3 Funds With Software Exposure As Post Quantum Encryption Looms",
-    "title_en": "3 Funds With Software Exposure As Post Quantum Encryption Looms",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-post-171057868.html?.tsrc=rss",
-    "source": "雅虎财经",
-    "source_en": "YahooFinance",
-    "summary": "Funds built around software, cybersecurity and tech often look interchangeable from their tickers. Pick one without checking what it actually owns and you can end up with a very different bet than you intended. That matters more this week after the NSA and eight major technology companies pushed urg",
-    "summary_en": "Funds built around software, cybersecurity and tech often look interchangeable from their tickers. Pick one without checking what it actually owns and you can end up with a very different bet than you intended. That matters more this week after the NSA and eight major technology companies pushed urg",
-    "date": "2026-12-04",
-    "id": 17,
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
@@ -272,9 +256,25 @@
     ]
   },
   {
-    "title": "红利低波100指数2026年样本调整方案分析",
+    "title": "从AI密码冲击谈谈量子安全与网安重构",
     "title_en": null,
-    "url": "http://www.xueqiu.com/6828304753/419628579",
+    "url": "http://www.xueqiu.com/5332385101/419778600",
+    "source": "雪球",
+    "source_en": null,
+    "summary": "",
+    "summary_en": null,
+    "date": "2026-12-04",
+    "id": 17,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "最具迷惑性的金矿：品位越高，就越赚钱吗？",
+    "title_en": null,
+    "url": "http://www.xueqiu.com/4570840596/419775792",
     "source": "雪球",
     "source_en": null,
     "summary": "",
@@ -282,15 +282,15 @@
     "date": "2026-12-04",
     "id": 18,
     "importance": "low",
-    "analysis": "市场情绪受多重因素影响，建议投资者保持理性，关注基本面和长期趋势。",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
-      "股市"
+      "财经"
     ]
   },
   {
-    "title": "随想402 美股交易结构的调整",
+    "title": "无人在意的角落，江西锂云母正在衰竭",
     "title_en": null,
-    "url": "http://www.xueqiu.com/1438190065/419630202",
+    "url": "http://www.xueqiu.com/5758306526/419798243",
     "source": "雪球",
     "source_en": null,
     "summary": "",
@@ -300,13 +300,13 @@
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
-      "股市"
+      "财经"
     ]
   },
   {
-    "title": "内外宏观显著波动，黄金＞铜资产震荡为主",
+    "title": "A股暴涨暴跌是一种出清！出清了谁？",
     "title_en": null,
-    "url": "http://www.xueqiu.com/1881623904/419670297",
+    "url": "http://xueqiu.com/1843761023/419768629",
     "source": "雪球",
     "source_en": null,
     "summary": "",
@@ -316,16 +316,16 @@
     "importance": "low",
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
-      "财经"
+      "股市"
     ]
   },
   {
-    "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
+    "title": "两颗新星相遇之地：华擎展示幻影电竞 Z990 Nova WiFi 主板",
     "title_en": null,
-    "url": "https://www.ithome.com/1/036/673.htm",
+    "url": "https://www.ithome.com/1/037/232.htm",
     "source": "IT之家",
     "source_en": null,
-    "summary": "IT之家 12 月 4 日消息，EA《钢铁侠》游戏今日凌晨释出首支正式预告。本作计划 2027 年发售，将登陆 PS5、Xbox Series X|S 和 PC 平台。另外，2027 年 1 月 20 日，官方还将发布实机游玩视频，届时则会公布具体玩法。据IT之家此前报道，这款《钢铁侠》游戏于 2022 年官宣，当时 EA 与漫威娱乐宣布达成多款作品的合作，共同打造动作冒险游戏，《钢铁侠》是其中之一。游戏定位为单人第三人称动作冒险作品。此前流出的画面显示，钢铁侠登上一艘仍在建造中的神盾局航母，并在疑似芝加哥的城市上空飞行。相关阅读：《官宣已 4 年，EA〈钢铁侠〉游戏先导预告已放出》《EA〈钢",
+    "summary": "IT之家 12 月 4 日消息，Intel（英特尔）将于明年推出第 4 代酷睿 Ultra \"Nova Lake\" 处理器，而华擎 (ASRock) 的主板产品线中正好有 Phantom Gaming Nova 这一等级。果不其然，华擎今日以幻影电竞 Z990 Nova WiFi 启动了其英特尔 Z990 主板产品线的预热。该型号延续了家族式美术风格，配备 2L-ILM 双杠杆固定结构，拥有 2 条合金加固的全长 PCIe 插槽，其中主 PCIe 插槽支持快速释放。",
     "summary_en": null,
     "date": "2026-12-04",
     "id": 21,
@@ -336,28 +336,28 @@
     ]
   },
   {
-    "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
+    "title": "字节“扣子”品牌 12 月 11 日起将升级为 TRAE 轻量版，纳入 TRAE 产品与生态体系",
     "title_en": null,
-    "url": "https://www.ithome.com/1/036/671.htm",
+    "url": "https://www.ithome.com/1/037/209.htm",
     "source": "IT之家",
     "source_en": null,
-    "summary": "IT之家 12 月 4 日消息，Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。IT之家附领取链接：《Strange Antiquities》《Strange Antiquities》是一款以 Undermere 为背景的神秘题材游戏。玩家将扮演一名神秘学术士学徒，探索各种神秘文物，辨别具有魔法力量的物品，并帮助当地居民解决问题，逐步揭开小镇隐藏的黑暗谜团。作为《Strange Horticulture》的续作，《Strange Antiquities》延续了前作的神秘学主题，加入探索和解谜等元素，玩家需要通过调查寻找线索",
+    "summary": "IT之家 12 月 4 日消息，字节旗下扣子宣布，12 月 11 日起，扣子将正式升级为 TRAE 轻量版，网页、客户端和 App 将同步启用全新名称与品牌标识。官方表示，此次品牌焕新，扣子将纳入 TRAE 的产品与生态体系，打通更强大的 AI 能力与技术资源。用户原有的产品功能、已获权益、工作区数据不变，无需重新适应。品牌升级期间，官方准备了以下专属福利，IT之家附相关服务与规则说明如下：一、登录积分限时翻倍为了回馈新老用户，每日登录积分限时翻倍。2026 年 12 月 4 日 14:00 至 12 月 15 日 24:00（北京时间），包括免费版在内的个人版用户每天登录可领取 120 积分",
     "summary_en": null,
     "date": "2026-12-04",
     "id": 22,
     "importance": "low",
-    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
     "tags": [
-      "财经"
+      "科技"
     ]
   },
   {
-    "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
+    "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
     "title_en": null,
-    "url": "https://www.ithome.com/1/036/669.htm",
+    "url": "https://www.ithome.com/1/037/190.htm",
     "source": "IT之家",
     "source_en": null,
-    "summary": "IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高的图形及 AI 推理性能。英特尔 Arc Pro B65 Super 最高速频率达 2.75GHz，高于标准版 Arc Pro B65 的 2.4GHz；功耗上限（TBP）则从 200W 提升至 260W。核心硬件方面，该显卡配备 20 个 Xe2 核心和 32GB GDDR6 显存，显存带宽最高可达 608GB/s，与标准版 Arc Pro B65 保持一致。英特尔表示，提高图形频率后，Arc P",
+    "summary": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。官方表示，基于千问大模型，百慕大科研大模型系统将科研人员置于研究的主导地位，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。据介绍，在运筹优化 MIPLIB 开放难题集的评测中，105 道题目打破历史取得更优解，更优解的数量是海外头部模型叠加商业求解器方案的 5 倍以上；百慕大系统通过自行编写算法、自主寻找使用开源工具找到满足复杂约束的更优解，同时借助数学推导界定剩余优化空间，研究过程中发现的特殊结构和新",
     "summary_en": null,
     "date": "2026-12-04",
     "id": 23,
@@ -368,12 +368,12 @@
     ]
   },
   {
-    "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
+    "title": "工信部印发汽车“三新”准入管理办法，2027 年 1 月 1 日施行",
     "title_en": null,
-    "url": "https://www.ithome.com/1/036/668.htm",
+    "url": "https://www.ithome.com/1/037/181.htm",
     "source": "IT之家",
     "source_en": null,
-    "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布，绿联 NAS 私有云正式接入鸿蒙生态，移动端 & 电脑端均可搜索下载「绿联云」应用，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。绿联官方表示：HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，选择卓易通作为中转，打造安卓兼容运行环境。在接入鸿蒙生态之前，不少鸿蒙用户用的就是卓易通版本绿联云。因此，最初规划绿联云鸿蒙版的时候，曾考虑过简单方案：做一个套件，补足卓易通版本覆盖不到的痛点即可。但在认真倾听用户反",
+    "summary": "IT之家 12 月 4 日消息，12 月 4 日，工业和信息化部印发《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法（试行）》（工信部通装〔2026〕272 号），自 2027 年 1 月 1 日起施行。据官方公布信息，办法所称新技术、新工艺、新材料，是指企业为提高产品质量安全水平、改善产品性能、优化产品功能或提升生产效率，在汽车行业具有先进性，且可能改变安全、环保、节能、防盗性能的技术、工艺、材料。企业及产品因应用“三新”无法完全满足现行准入条件的，应按办法申请附条件准入。IT之家注意到，办法共五章二十六条，适用于国内道路机动车辆生产企业及产品。申请附条件产品准入的企业，应",
     "summary_en": null,
     "date": "2026-12-04",
     "id": 24,
@@ -381,6 +381,54 @@
     "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
       "财经"
+    ]
+  },
+  {
+    "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+    "title_en": null,
+    "url": "https://sspai.com/post/119145",
+    "source": "少数派",
+    "source_en": null,
+    "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文",
+    "summary_en": null,
+    "date": "2026-12-04",
+    "id": 25,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+    "title_en": null,
+    "url": "https://sspai.com/post/119956",
+    "source": "少数派",
+    "source_en": null,
+    "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文",
+    "summary_en": null,
+    "date": "2026-12-04",
+    "id": 26,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+    "title_en": null,
+    "url": "https://sspai.com/post/119998",
+    "source": "少数派",
+    "source_en": null,
+    "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文",
+    "summary_en": null,
+    "date": "2026-12-04",
+    "id": 27,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
     ]
   },
   {
@@ -392,59 +440,11 @@
     "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文",
     "summary_en": null,
     "date": "2026-12-04",
-    "id": 25,
-    "importance": "low",
-    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
-    "tags": [
-      "财经"
-    ]
-  },
-  {
-    "title": "新玩意 257｜少数派的编辑们最近买了啥？",
-    "title_en": null,
-    "url": "https://sspai.com/post/119988",
-    "source": "少数派",
-    "source_en": null,
-    "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文",
-    "summary_en": null,
-    "date": "2026-12-04",
-    "id": 26,
-    "importance": "low",
-    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
-    "tags": [
-      "财经"
-    ]
-  },
-  {
-    "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
-    "title_en": null,
-    "url": "https://sspai.com/post/119957",
-    "source": "少数派",
-    "source_en": null,
-    "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文",
-    "summary_en": null,
-    "date": "2026-12-04",
-    "id": 27,
-    "importance": "low",
-    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
-    "tags": [
-      "财经"
-    ]
-  },
-  {
-    "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-    "title_en": null,
-    "url": "https://sspai.com/post/119930",
-    "source": "少数派",
-    "source_en": null,
-    "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文",
-    "summary_en": null,
-    "date": "2026-12-04",
     "id": 28,
     "importance": "low",
-    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
     "tags": [
-      "科技"
+      "财经"
     ]
   }
 ]
