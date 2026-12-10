@@ -1,0 +1,450 @@
+[
+  {
+    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "title_en": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    "source": "美国消费者新闻与商业频道",
+    "source_en": "CNBC",
+    "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+    "summary_en": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+    "date": "2026-12-10",
+    "id": 1,
+    "importance": "high",
+    "analysis": "货币政策变动对全球金融市场有重要影响，投资者应密切关注后续政策走向和相关经济数据。",
+    "tags": [
+      "美联储"
+    ]
+  },
+  {
+    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "title_en": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "source": "美国消费者新闻与商业频道",
+    "source_en": "CNBC",
+    "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+    "summary_en": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+    "date": "2026-12-10",
+    "id": 2,
+    "importance": "high",
+    "analysis": "货币政策变动对全球金融市场有重要影响，投资者应密切关注后续政策走向和相关经济数据。",
+    "tags": [
+      "美联储"
+    ]
+  },
+  {
+    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "title_en": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+    "source": "美国消费者新闻与商业频道",
+    "source_en": "CNBC",
+    "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+    "summary_en": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+    "date": "2026-12-10",
+    "id": 3,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "title_en": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+    "source": "美国消费者新闻与商业频道",
+    "source_en": "CNBC",
+    "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+    "summary_en": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+    "date": "2026-12-10",
+    "id": 4,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+    "title_en": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+    "url": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
+    "source": "华尔街日报",
+    "source_en": "WSJ",
+    "summary": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
+    "summary_en": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
+    "date": "2026-12-10",
+    "id": 5,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "Comex Gold, Silver Settle Lower",
+    "title_en": "Comex Gold, Silver Settle Lower",
+    "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+    "source": "华尔街日报",
+    "source_en": "WSJ",
+    "summary": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+    "summary_en": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+    "date": "2026-12-10",
+    "id": 6,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "DeepSeek Won't Sink U.S. AI Titans",
+    "title_en": "DeepSeek Won't Sink U.S. AI Titans",
+    "url": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
+    "source": "华尔街日报",
+    "source_en": "WSJ",
+    "summary": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
+    "summary_en": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
+    "date": "2026-12-10",
+    "id": 7,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "Financial Services Roundup: Market Talk",
+    "title_en": "Financial Services Roundup: Market Talk",
+    "url": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
+    "source": "华尔街日报",
+    "source_en": "WSJ",
+    "summary": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
+    "summary_en": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
+    "date": "2026-12-10",
+    "id": 8,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+    "title_en": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
+    "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+    "source": "市场观察",
+    "source_en": "MarketWatch",
+    "summary": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+    "summary_en": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+    "date": "2026-12-10",
+    "id": 9,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "title_en": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "source": "市场观察",
+    "source_en": "MarketWatch",
+    "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+    "summary_en": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+    "date": "2026-12-10",
+    "id": 10,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+    "title_en": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+    "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+    "source": "市场观察",
+    "source_en": "MarketWatch",
+    "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+    "summary_en": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+    "date": "2026-12-10",
+    "id": 11,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+    "title_en": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+    "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+    "source": "市场观察",
+    "source_en": "MarketWatch",
+    "summary": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+    "summary_en": "Nvidia was able to get the much-anticipated filing out by its extended deadline.",
+    "date": "2026-12-10",
+    "id": 12,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+    "title_en": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+    "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb?.tsrc=rss",
+    "source": "雅虎财经",
+    "source_en": "YahooFinance",
+    "summary": "Apple's stock price has risen faster than its earnings, while investors may have already factored GTA 6's expected success into Take-Two's share price.",
+    "summary_en": "Apple's stock price has risen faster than its earnings, while investors may have already factored GTA 6's expected success into Take-Two's share price.",
+    "date": "2026-12-10",
+    "id": 13,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
+    "title_en": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-inc-aapl-attracting-224958601.html?.tsrc=rss",
+    "source": "雅虎财经",
+    "source_en": "YahooFinance",
+    "summary": "Apple Inc. (NASDAQ:AAPL) is placed tenth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value i",
+    "summary_en": "Apple Inc. (NASDAQ:AAPL) is placed tenth on our list of What Is Billionaire Richard Chilton Buying? His 10 Biggest Stock Holdings. Richard Chilton, the billionaire founder and CEO of Chilton Investment Company, has built his reputation over more than three decades on disciplined, fundamental value i",
+    "date": "2026-12-10",
+    "id": 14,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+    "title_en": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+    "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
+    "source": "雅虎财经",
+    "source_en": "YahooFinance",
+    "summary": "Apple's stock trades at an expensive valuation.",
+    "summary_en": "Apple's stock trades at an expensive valuation.",
+    "date": "2026-12-10",
+    "id": 15,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+    "title_en": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+    "source": "雅虎财经",
+    "source_en": "YahooFinance",
+    "summary": "The two-day hearing targets a 1.8 billion deterrent lump sum, the bulk of the 2024 music-streaming penalty that stemmed from Spotify's complaint.",
+    "summary_en": "The two-day hearing targets a 1.8 billion deterrent lump sum, the bulk of the 2024 music-streaming penalty that stemmed from Spotify's complaint.",
+    "date": "2026-12-10",
+    "id": 16,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "最强最全——港股红利基金全对比（8大指数 · 81只场内外基金 · 场内ETF）⭐建议收藏",
+    "title_en": null,
+    "url": "http://www.xueqiu.com/7734995747/420579426",
+    "source": "雪球",
+    "source_en": null,
+    "summary": "",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 17,
+    "importance": "low",
+    "analysis": "市场情绪受多重因素影响，建议投资者保持理性，关注基本面和长期趋势。",
+    "tags": [
+      "股市"
+    ]
+  },
+  {
+    "title": "在分歧中前行——明年初VS年中｜国产链VS海外链｜SemiAnalysis VS JPM",
+    "title_en": null,
+    "url": "http://www.xueqiu.com/3196557688/420571111",
+    "source": "雪球",
+    "source_en": null,
+    "summary": "",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 18,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "近期思考梳理之二：算力、存储与智能驾驶",
+    "title_en": null,
+    "url": "http://www.xueqiu.com/1429017328/420538870",
+    "source": "雪球",
+    "source_en": null,
+    "summary": "",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 19,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "白酒三巨头“长期持有”排位赛：茅台、五粮液、泸州老窖，现在该选谁？",
+    "title_en": null,
+    "url": "http://www.xueqiu.com/7163602268/420519139",
+    "source": "雪球",
+    "source_en": null,
+    "summary": "",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 20,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "雷军晒小米 AI 眼镜 Pro 智能识别能力：提供金融级虹膜支付，支付宝确认支持 AI 付功能",
+    "title_en": null,
+    "url": "https://www.ithome.com/1/040/023.htm",
+    "source": "IT之家",
+    "source_en": null,
+    "summary": "IT之家 12 月 10 日消息，小米创办人、董事长兼 CEO 雷军今日发布视频，介绍了小米 AI 眼镜 Pro 智能识别功能。据雷军介绍，小米 AI 眼镜 Pro 可识别翻译菜单，并提供金融级虹膜支付能力。根据小米官方说明，这款眼镜搭载先进眼动追踪系统，小巧鼻托内藏有红外灯与微型高速镜头。观看 1 米距离物品，识别误差小于 1.5 度。支付宝官方今日转发了雷军的视频，并强调小米 AI 眼镜 Pro 支持支付宝 AI 付功能。IT之家注意到，小米 AI 眼镜 Pro 最核心的卖点之一是首发搭载第一人称 Vlog 相机。该产品配备 1/2.75 英寸大底传感器，官方称进光量提升达 69%，可支持",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 21,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "小米米家全效空气净化器 2 Ultra 开售：升降顶部出风口，首发 5799 元",
+    "title_en": null,
+    "url": "https://www.ithome.com/1/040/015.htm",
+    "source": "IT之家",
+    "source_en": null,
+    "summary": "IT之家 12 月 10 日消息，小米米家全效空气净化器 2 Ultra 今日正式开售，首发价 5799 元。京东小米米家全效空气净化器 2 Ultra 首发 5799 元直达链接新品宣称强效净化 147 种空气污染，升级醛能解 2.0 多效分解。强效去除家装持续释放的各类污染，广谱去除醛类、苯系物、烷烃类气态污染物。新一代醛能解 2.0 催化分解，攻克单一分解甲醛难题，强效分解醛、酸类气态污染。解决板材、油烟、软装引发的缓释空气威胁，长效催化分解，无需换芯。该产品还支持广谱净化 108 种异味污染，将宠物异味、厨房油烟、日常异味有效去除；对花粉、尘螨、宠物毛屑等过敏原强效滤除，缓解过敏季带来",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 22,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "大疆农业发布 T120 农业无人机、智能补给站与 SV 智能灌溉系统",
+    "title_en": null,
+    "url": "https://www.ithome.com/1/040/012.htm",
+    "source": "IT之家",
+    "source_en": null,
+    "summary": "IT之家 12 月 10 日消息，大疆农业今日发布三款智能农机装备：旗舰农业无人飞机 T120、智能补给站和 SV 智能灌溉系统，覆盖空中植保和田间灌溉。其中，智能补给站与 SV 智能灌溉系统是大疆农业在无人机之外首次发布的两个新品类。据介绍，T120 在喷洒、播撒、吊运三大作业场景的能力均有提升，算法、算力与安全系统同步升级；智能补给站在满足补给条件时，充电 3 分钟即可支撑满载循环作业；SV 智能灌溉系统支持轮灌预演与一键均压，大田作物在适用工况下可实现一个灌溉季免换电。T120这款农业无人机围绕喷洒、播撒、吊运三类任务升级飞行平台与作业系统，喷洒容量 87 公斤、播撒容量 150 升、吊",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 23,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "北京越野 BJ40 增程新增 192 线激光雷达版：18.98 万元，城区领航终身免费",
+    "title_en": null,
+    "url": "https://www.ithome.com/1/040/011.htm",
+    "source": "IT之家",
+    "source_en": null,
+    "summary": "IT之家 12 月 10 日消息，北京越野 BJ40 增程激光雷达版今日正式上市，官方指导价 20.98 万元，叠加 2 万元超级置换补贴后限时焕新价 18.98 万元，与在售的 252 Ultra 版同价。其核心变化是在原有增程动力与硬派越野底盘基础上，增加了一颗车顶激光雷达，并将辅助驾驶能力从高速场景延伸至城区，且城市与高速领航辅助驾驶功能终身免费使用。激光雷达位于前风挡上方中央，凸起体积较为明显，是外观上最直接的识别特征。全车感知硬件由纯视觉版的 26 颗增至 27 颗，包括 1 颗 192 线激光雷达、3 颗毫米波雷达、11 颗高清摄像头和 12 颗超声波雷达。智驾平台方面，此前 BJ",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 24,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+    "title_en": null,
+    "url": "https://sspai.com/post/117393",
+    "source": "少数派",
+    "source_en": null,
+    "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 25,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+    "title_en": null,
+    "url": "https://sspai.com/post/93614",
+    "source": "少数派",
+    "source_en": null,
+    "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 26,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  },
+  {
+    "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+    "title_en": null,
+    "url": "https://sspai.com/post/120288",
+    "source": "少数派",
+    "source_en": null,
+    "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 27,
+    "importance": "low",
+    "analysis": "科技发展推动产业升级，相关领域投资机会值得关注，但需评估估值风险。",
+    "tags": [
+      "科技"
+    ]
+  },
+  {
+    "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+    "title_en": null,
+    "url": "https://sspai.com/post/120244",
+    "source": "少数派",
+    "source_en": null,
+    "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文",
+    "summary_en": null,
+    "date": "2026-12-10",
+    "id": 28,
+    "importance": "low",
+    "analysis": "该新闻值得关注，建议持续跟踪相关动态以评估对投资组合的潜在影响。",
+    "tags": [
+      "财经"
+    ]
+  }
+]
